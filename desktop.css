@@ -1,0 +1,96 @@
+/*for desktop*/
+.col-1{width: 8.33%;}
+ .col-2{width: 16.66%;}
+ .col-3{width: 25%;}
+ .col-4{width: 33.33%;}
+ .col-5{width: 41.66%;}
+ .col-6{width: 50%;}
+ .col-7{width: 58.33%;}
+ .col-8{width: 66.66%;}
+ .col-9{width: 75%;}
+ .col-10{width: 83.33%;}
+ .col-11{width: 91.66%;}
+ .col-12{width: 100%;}
+
+/*nav start*/
+ .nav-logo{
+   text-align: left;
+ }
+
+ .nav-heading h1 {
+    text-align: right;
+ }
+
+ .nav-menu{ 
+    flex-direction: row;
+    justify-content: flex-end;
+ }
+ .nav-menu a{
+    padding: 5px 10px;
+    margin: 20px 0px;
+    background-color: transparent;
+ }
+
+/*nav end*/
+
+/*profile start*/
+
+.profile .weather-icon-up{
+   
+    right: 100px;
+    width: 120px;
+    transition: width 2s , transform 2s ;
+}
+
+.profile .weather-icon-up:hover{
+   width: 140px;
+}
+
+
+.profile .weather-icon-down{
+    bottom: 20px;
+    left: 140px;
+    width: 120px;
+    transition: transform 2s , width 2s;
+}
+
+.profile .weather-icon-down:hover{
+   width: 140px;
+}
+
+.profile-desc p{
+    color: gray;
+    text-align: center;
+    margin-bottom: 10px;
+    margin: 0 auto;
+    width: 50%;
+}
+
+/*profile end*/
+
+
+/*about me*/
+.aboutme-img{
+   margin-top: 100px;
+
+}
+
+.aboutme-img img{
+   height: 270px;
+   width: 250px;
+}
+
+.aboutme-desc p{
+ text-align: left;
+}
+
+
+
+
+/*about me*/
+
+/*experience start*/
+.expereience{
+padding: 1% 5%;
+}
+/*experience end*/
